@@ -40,3 +40,4 @@ test*/**/*.tmp.*
 *.*-workspace
 research/
 *.old
+BUGREPORT-*.md
