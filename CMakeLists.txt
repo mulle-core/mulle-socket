@@ -8,7 +8,7 @@
 #
 cmake_minimum_required( VERSION 3.13...99.99)
 
-project( mulle-socket VERSION 0.0.1 LANGUAGES C)
+project( mulle-socket VERSION 1.0.1 LANGUAGES C)
 
 # Force-link this library into its consumers. Objective-C libraries with
 # atinit/atexit constructors want this ON, so their objects end up in the

@@ -41,7 +41,7 @@
 #include <stdint.h>
 
 
-#define MULLE__SOCKET_VERSION  ((1UL << 20) | (0 << 8) | 0)
+#define MULLE__SOCKET_VERSION  ((1UL << 20) | (0 << 8) | 1)
 
 
 static inline unsigned int   mulle_socket_get_version_major( void)

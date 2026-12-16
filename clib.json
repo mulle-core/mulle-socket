@@ -1,6 +1,6 @@
 {
    "name" : "mulle-socket",
-   "version" : "1.0.0",
+   "version" : "1.0.1",
    "description" : "🧦 TCP that reads the same on both sides of the fence",
    "keywords" : [],
    "license" : "BSD-3-Clause",
